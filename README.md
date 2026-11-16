@@ -4,29 +4,11 @@ Graduando em **Ciência da Computação** na **Universidade Federal de Itajubá 
 
 Atualmente, estou aprendendo habilidades de **Business Intelligence** e **Data Storytelling**, além de atuar como Gerente de Projetos na **byron.solutions** (Empresa Júnior da UNIFEI)
 
-### Tecnologias & Habilidades
+### Tecnologias & Ferramentas
 
-**Linguagens de Programação**
-- ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-- ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-- ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-- ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-- ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-**Desenvolvimento Web & Backend**
-- ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-- ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-- ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-- ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Banco de Dados & Análise de Dados**
-- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-- ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-**Design, Gestão & Ferramentas**
-- ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-- ![SCRUM](https://img.shields.io/badge/SCRUM-Agile-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-- ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+- Python, C, JavaScript, TypeScript
+- React, Next.js, Node.js, PostgreSQL, PowerBI
+- Figma, Notion
 
 
 ### 📫 Vamos nos conectar!
