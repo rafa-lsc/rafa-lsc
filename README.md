@@ -2,10 +2,9 @@
 
 Graduando em **Ciência da Computação** na **Universidade Federal de Itajubá (UNIFEI)** 
 
-Atualmente, estou aprendendo habilidades de **Business Intelligence** e **Data Storytelling**, além de atuar como Gerente de Projetos na **byron.solutions** (Empresa Júnior da UNIFEI)
+Atualmente, atuo como gerente de projetos e desenvolvedor web na **byron.solutions** (Empresa Júnior da UNIFEI). Também me interesso por análise de dados, e estou me aprofundando para aplicar técnicas de **exploração e visualização** da melhor forma nos projetos
 
-### Tecnologias & Ferramentas
-
+Linguagens e Tecnologias:
 - Python, C, JavaScript, TypeScript
 - React, Next.js, Node.js, PostgreSQL, PowerBI
 - Figma, Notion
